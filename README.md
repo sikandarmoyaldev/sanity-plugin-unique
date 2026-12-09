@@ -1,6 +1,6 @@
 # 🔑 sanity-plugin-unique
 
-A simple **Sanity Studio v3** plugin that provides a reusable **unique string field type**.  
+A simple **Sanity Studio v6 and v7** plugin that provides a reusable **unique string field type**.  
 It ensures fields like `email`, `username`, or any other string are **globally unique** across documents.
 
 ## ✨ Features

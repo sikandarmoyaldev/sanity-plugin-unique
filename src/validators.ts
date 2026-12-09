@@ -1,7 +1,7 @@
 import groq from "groq";
 import type { SanityDocument, ValidationContext } from "sanity";
 
-import { getDocumentIds, normalizeValue, pathToGroqField } from "./utils";
+import { getDocumentIds, normalizeValue, pathToGroqField } from "./utils.js";
 
 /**
  * Unique field validator for Sanity string/slug fields.
