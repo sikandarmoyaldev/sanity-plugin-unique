@@ -1,6 +1,6 @@
 import { definePlugin } from "sanity";
 
-import { uniqueString } from "./fields/uniqueString";
+import { uniqueString } from "./fields/uniqueString.js";
 
 /**
  * Sanity Plugin: Unique Field Validator

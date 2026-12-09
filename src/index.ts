@@ -1,3 +1,3 @@
-export * from "./fields/uniqueString";
-export * from "./plugin";
-export * from "./validators";
+export * from "./fields/uniqueString.js";
+export * from "./plugin.js";
+export * from "./validators.js";

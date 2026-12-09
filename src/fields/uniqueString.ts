@@ -1,6 +1,6 @@
 import { defineType, StringRule } from "sanity";
 
-import { uniqueValidator } from "../validators";
+import { uniqueValidator } from "../validators.js";
 
 /**
  * A reusable unique string field type.
